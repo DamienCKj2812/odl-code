@@ -1,0 +1,30 @@
+# ── Database ──────────────────────────────────────────────────────────────────
+# 300 MB — too large for GitHub (hard limit 100 MB), download from Kaggle instead
+database.sqlite
+
+# ── Trained model weights ─────────────────────────────────────────────────────
+# Large binary files — reproducible by running the notebook
+*.h5
+*.keras
+
+# ── Keras-Tuner search artifacts ──────────────────────────────────────────────
+# Trial logs and weights from hyperparameter search — can be regenerated
+kt_lstm/
+kt_ae/
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Python ───────────────────────────────────────────────────────────────────
+__pycache__/
+*.pyc
+*.pyo
+venv/
+
+# ── Generated plot images ─────────────────────────────────────────────────────
+# Plots are regenerated each notebook run; no need to track binaries
+fig_*.png
+
+# ── Docker build cache ────────────────────────────────────────────────────────
+# Local Docker layer cache — never committed
+.docker/
